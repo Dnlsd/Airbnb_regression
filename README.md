@@ -2,7 +2,7 @@
 
 This project was my first Data Science study. Its aims to be a statistical discussion guided by a Machine Learn and some exploring data analysis.
 
-![imagem](reports\imagens\SHAP\summary_plot_100shufled.png)
+![imagem](reports/imagens/SHAP/summary_plot_100shufled.png)
 
 
 ## V03 statement
