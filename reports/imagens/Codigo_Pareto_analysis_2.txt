@@ -1,0 +1,20 @@
+
+measure_df_c = measure_df.copy()
+
+for column in measure_df_c.columns[2:]:
+    measure_df_c[f'%{column}'] = round(measure_df_c[column]/measure_df_c[column].max(), 3)
+    measure_df_c = measure_df_c.drop(column, axis=1)
+fig, axes = plt.subplots(ncols=3, nrows=2, 
+                         figsize=(20, 10), sharex=True)  # Create 2x3 grid
+
+# Flatten the axes array for easier iteration
+axes = axes.ravel()
+
+for column, ax in zip(measure_df_c.columns[2:], axes):
+    sns.pointplot(data=measure_df_c, x='n_of_features', y=column, ax=ax)
+    ax.set_title(f"Metric: {column}")  # Set individual subplot titles
+    ax.set_xlabel("Number of Features")  # Label for x-axis
+    ax.set_ylabel("Performance")  # Label for y-axis
+
+plt.tight_layout()  # Adjust layout to fit all plots neatly
+plt.show()

@@ -1,0 +1,13 @@
+fig, axes = plt.subplots(ncols=3, nrows=2, figsize=(20, 10), sharex=True)  # Create 2x3 grid
+
+# Flatten the axes array for easier iteration
+axes = axes.ravel()
+
+for column, ax in zip(measure_df.columns[2:], axes):
+    sns.pointplot(data=measure_df, x='n_of_features', y=column, ax=ax)
+    ax.set_title(f"Metric: {column}")  # Set individual subplot titles
+    ax.set_xlabel("Number of Features")  # Label for x-axis
+    ax.set_ylabel("Performance")  # Label for y-axis
+
+plt.tight_layout()  # Adjust layout to fit all plots neatly
+plt.show()

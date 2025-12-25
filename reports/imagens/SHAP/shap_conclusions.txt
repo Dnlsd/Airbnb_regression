@@ -1,0 +1,45 @@
+SHAP Conclusion
+
+- impacto do envolvimento do host no site:
+
+calendar_updated: Temos um período de vários meses de diferença (2018 a 2020). 
+Isso quer dizer que que um valor maior de "calendar_updated" pode indicar um
+nível de "desleixo" ou "falta de preocupação" com o imóvel. Certamente o preço
+também deve estar desatualizado. Portanto, se presumirmos o comportamento humano,
+há uma chance não nula de ao se atualizar a disponibilidade desse tipo de imóvel
+(em um período de baixa temporada no rio de janeiro, se tomarmos novembro a janeiro como
+alta temporada e jun/jul a setembro, maio foi o mês de referência da coleta) o dono
+revisite os preços e ajuste para ser mais competitivo no período. Em contrapartida,
+aqueles pouco preocupados com o período do ano deixam um valor médio maior ignorando
+o fenômeno da sazonalidade.
+
+
+host_verifications_'reviews': Em um mundo ideial, eu pensaria que talvez os host mais 
+envolvido (que recebe reviews) seja mais atento a oscilações de mercado e ajuste o preço. 
+Receber reviews pode indicar uma pessoa preocupada com o imóvel. Porém, pensando como um
+usuário do site e cliente de outros serviços, certamente eu só lembro de avaliar quando
+o serviço é ruim. Então, quem sabe, ser avaliado significa ser mal avaliado? 
+Se tomarmos o gráfico de correlação entre host_verifications_'reviews' e 'days_host_sice'
+temos um indício que muitos hosts antigos já foram avaliados, e pelo tempo (>1500 dias)
+Certamente já foram em algum momento avaliados negativamente. Isso pode indicar um imóvel
+pior e que só pode exigir valores menores (bem comum em grandes/antigas cidades para 
+imóveis de preço médio-baixo)
+
+
+- óbivo, digno de nota:
+extra_people: Valores menores para uma pessoa extra tendem a aumentar o preço do imóvel,
+afinal se ganha por um lado e se perde por outro.
+
+bedrooms and bathromms: mais banheiros e camamas aumenta o preço.
+
+room_type_Entire home/apt: as pessoas gostam de alugar casas. (populada com 1 ou 0)
+
+accomodates: claro, mais quartos, maior o valor.
+
+latitude: Latitude influencia mais e de forma mais evidente. A zona sul (latutude menor)
+é, via de regra, mais bem valorizada no Rio de Janeiro, ao contrário da zona norte.
+
+cancellation_policy_flexible: certamente um risco maior para o dono do imóvel, e isso
+implica no preço.
+
+

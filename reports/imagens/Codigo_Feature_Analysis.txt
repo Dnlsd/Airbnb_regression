@@ -1,0 +1,12 @@
+# Model_ExtraTrees = models_Forest['ExtraTreesRegressor']
+Model_ExtraTrees = model
+
+equation = pd.DataFrame(Model_ExtraTrees.feature_importances_, x_train.columns)
+equation.sort_values(by=0, ascending=False, inplace=True)
+
+plt.figure(figsize=(15, 5))
+
+ax = sns.barplot(x=equation.index, y=equation[0])
+ax.tick_params('x', rotation=90)
+
+plt.show()
